@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <declare-styleable name="StyledButton">
+        <attr name="buttonBackgroundColor" format="color"/>
+        <attr name="buttonTextColor" format="color"/>
+        <attr name="buttonTextSize" format="dimension"/>
+        <attr name="buttonCornerRadius" format="dimension"/>
+        <attr name="buttonAllCaps" format="boolean"/>
+    </declare-styleable>
+
+    <declare-styleable name="CustomInputView">
+        <attr name="customLabel" format="string"/>
+        <attr name="customHint" format="string"/>
+
+        <attr name="customInputType" format="enum">
+            <enum name="text" value="0"/>
+            <enum name="number" value="1"/>
+            <enum name="email" value="2"/>
+            <enum name="password" value="3"/>
+        </attr>
+
+        <attr name="labelColor" format="color"/>
+        <attr name="inputTextColor" format="color"/>
+        <attr name="inputHintColor" format="color"/>
+        <attr name="inputBackgroundColor" format="color"/>
+        <attr name="inputCornerRadius" format="dimension"/>
+    </declare-styleable>
+
+</resources>
